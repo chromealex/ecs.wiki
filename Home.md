@@ -1,4 +1,4 @@
-<a href="https://github.com/chromealex/ecs"><img src="Docs/Logo.png" width="300px" height="150px" align="left" /></a>
+<a href="https://github.com/chromealex/ecs"><img src="https://github.com/chromealex/ecs/blob/master/Docs/Logo.png" width="300px" height="150px" align="left" /></a>
 
 <div><h4>ME.ECS - it's ECS implementation for Unity Engine with full state automatic rollbacks. In general ME.ECS could be used for multiplayer real-time strategy games (or any tcp-based) because of Network support out of the box with automatic rollbacks. You can set up tick time for your game and ME.ECS will store your state and automatically sync game instances using minimum traffic (just user RPC calls, no full game sync required).</h4></div>
 
@@ -47,6 +47,6 @@ E-Mail: chrome.alex@gmail.com</br>
 Facebook: https://www.facebook.com/chrome.alex</br>
 
 ## How It Works
-![](Readme/HowItWorks.png?raw=true "How It Works")
+![](https://github.com/chromealex/ecs/blob/master/Readme/HowItWorks.png?raw=true "How It Works")
 ## Update
-![](Readme/UpdateTick.png?raw=true "Update Tick")
+![](https://github.com/chromealex/ecs/blob/master/Readme/UpdateTick.png?raw=true "Update Tick")
