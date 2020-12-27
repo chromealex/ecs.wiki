@@ -15,29 +15,29 @@ https://github.com/chromealex/ecs-submodule
 ## Glossary
 | Link | Description |
 | ------ | ----- |
-| [Video Tutorials](Docs/VideoTutorials.md) | Here are some links to youtube channel which shows how to use some features |
-| [Classes](Docs/Manual-Classes.md) | All classes and structures used in ME.ECS |
-| [Deterministic Operations](Docs/Manual-Deterministic.md) | Deterministic Operations like Random and GetHashCode in collections |
-| [Default Modules](Docs/DefaultModules.md) | Describe default modules included in ME.ECS by default |
-| [Create World](Docs/Manual-CreatingWorld.md) | Describe how to create new world and set up your empty project |
-| [Create Feature](Docs/Manual-CreatingFeature.md) | How to create new feature |
-| [Create System](Docs/Manual-CreatingSystems.md) | How to create new system |
-| [Create Module](Docs/Manual-CreatingModules.md) | How to create new module |
-| [Create Entity](Docs/Manual-CreatingEntities.md) | How to create new entity |
-| [Create Component](Docs/Manual-CreatingComponents.md) | How to create new component |
-| [Create Filter](Docs/Manual-CreatingFilters.md) | How to create new filter |
-| [Create Marker](Docs/Manual-CreatingMarkers.md) | How to create new marker |
-| [Register Prefabs](Docs/Manual-RegisteringPrefabs.md) | How to register prefab in ME.ECS |
-| [Instantiate View](Docs/Manual-InstantiatingViews.md) | How to instantiate view from previously registered prefab |
-| [Update Views](Docs/Manual-UpdatingViews.md) | How to update views with entity data |
-| [Send User Input](Docs/Manual-SendingUserInputToWorld.md) | How to send user inputs to systems |
-| [Send UI Events](Docs/Manual-SendingUIEventsToWorld.md) | How to send events from UI to systems |
-| [Receive User Input](Docs/Manual-ReceivingUserInputInWorld.md) | How to receive markers in systems |
-| [Send and Receive RPC Calls](Docs/Manual-SendingAndReceivingRPCCalls.md) | How to register object in **NetworkModule**, send and receive RPC packages |
-| [Defines](Docs/Defines.md) | Define usage |
-| [Data Configs](Docs/DataConfig-Readme.md) | How to create and use data configs |
-| [Global Events](Docs/GlobalEvents-Readme.md) | How to create and use global events |
-| [Code Generators](Docs/CodeGenerators.md) | Code Generators usage |
+| [Video Tutorials](Video-Tutorials) | Here are some links to youtube channel which shows how to use some features |
+| [Classes](Manual-Classes) | All classes and structures used in ME.ECS |
+| [Deterministic Operations](Manual-Deterministic) | Deterministic Operations like Random and GetHashCode in collections |
+| [Default Modules](DefaultModules) | Describe default modules included in ME.ECS by default |
+| [Create World](Manual-CreatingWorld) | Describe how to create new world and set up your empty project |
+| [Create Feature](Manual-CreatingFeature) | How to create new feature |
+| [Create System](Manual-CreatingSystems) | How to create new system |
+| [Create Module](Manual-CreatingModules) | How to create new module |
+| [Create Entity](Manual-CreatingEntities) | How to create new entity |
+| [Create Component](Manual-CreatingComponents) | How to create new component |
+| [Create Filter](Manual-CreatingFilters) | How to create new filter |
+| [Create Marker](Manual-CreatingMarkers) | How to create new marker |
+| [Register Prefabs](Manual-RegisteringPrefabs) | How to register prefab in ME.ECS |
+| [Instantiate View](Manual-InstantiatingViews) | How to instantiate view from previously registered prefab |
+| [Update Views](Manual-UpdatingViews) | How to update views with entity data |
+| [Send User Input](Manual-SendingUserInputToWorld) | How to send user inputs to systems |
+| [Send UI Events](Manual-SendingUIEventsToWorld) | How to send events from UI to systems |
+| [Receive User Input](Manual-ReceivingUserInputInWorld) | How to receive markers in systems |
+| [Send and Receive RPC Calls](Manual-SendingAndReceivingRPCCalls) | How to register object in **NetworkModule**, send and receive RPC packages |
+| [Defines](Defines) | Define usage |
+| [Data Configs](DataConfig-Readme) | How to create and use data configs |
+| [Global Events](GlobalEvents-Readme) | How to create and use global events |
+| [Code Generators](CodeGenerators) | Code Generators usage |
 | [Pathfinding Package](https://github.com/chromealex/ecs-submodule/tree/master/ECSPathfinding) | Here is Pathfinding Package readme |
 | [Serializer Package](https://github.com/chromealex/ecs-submodule/tree/master/ECSSerializer) | Here is Serializer Package readme |
 
