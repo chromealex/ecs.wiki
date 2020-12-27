@@ -1,1 +1,0 @@
-![](https://github.com/chromealex/ecs/tree/master/Docs/Footer.png)
